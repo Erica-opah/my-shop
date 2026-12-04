@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Rare Beauty </title>
+        <meta name="description" content="You Are Rare. Be Uniquely You">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="logo">Rare  <span>Beauty</span></a>
+            <button class="nav-toggle" aria-label="=Toggle menu"></button>
+            <nav class="nav-links">
+            <a href="shop.html">Shop</a> <a href="#about" >About</a>
+            <button class="cart-btn" data-cart-open aria-label="Open cart">
+                Cart<span class="badge" data-cart-count>0</span>
+                
+            </button>
+        </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div  class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">Makeup Products</p>
+                    <h1>You are rare  </h1>
+                    <p class="lead">Discover beauty that celebrates your individuality.
+                        Explore our collection of makeup products designed to help you express yourself , feel
+                    confident and embrace your natural beauty</p></div>
+                <div class="hero-art">
+                    <img src="images/rare_beauty.avif" alt="Rare Beauty" class="hero-img blob-shape">
+                    <img src="images/liquid contour.jpg" alt="liquid contour" class="mini-circle">
+                </div>
+            
+        </section>
+
+        <section class="perks">
+            <div class="container perks-grid">
+
+                <div><strong>Free shipping</strong><span> On orders over $75</span></div>
+                <div><strong>30 days returns</strong><span> No questions asked</span></div>
+                <div><strong>Made to enhance your natural beauty</strong></div>
+
+            </div>
+        </section>
+
+        <section class="section" id="featured">
+            <div class="container">
+                <div class="section-head" id="featured">
+                    <h2> Best sellers </h2>
+                    <a href="shop.html" class="link"> View all</a>
+                </div>
+                <div class="grid" id="featured-grid"></div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Shop by room</h2>
+                </div>
+
+            </div><div class="category-grid" id="category-grid"></div>
+        </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container about">
+                <h2>About us</h2>
+                <p>Rare Beauty is all about celebrating what makes you uniques. We believe makeup should 
+                    be fun, inspiring and a way to expresss who you truly are. From soft, natural looks to bold,beautiful
+                    styles, our products are designed to help you feel confident, embrace your individually
+                    and shine in your own way. Because beauty begins with being yourself.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span>Rare Beauty. All rights reserved.</p>
+        </div>
+    </footer>
+    <!-- Cart drawer -->
+     <div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+  <div class="cart-head">
+    <h2>Your cart</h2>
+    <button class="icon-btn" data-cart-close aria-label="Close cart">X</button>
+  </div>
+
+  <ul class="cart-items" id="cart-items"></ul>
+
+  <div class="cart-foot">
+    <div class="cart-total">
+        <p id="shipping-message"></p>
+      <span>Total</span>
+      <strong id="cart-total">$0.00</strong>
+    </div>
+    <p id="shipping-message"></p>
+    <button class="checkout-btn" data-checkout>Checkout</button>
+    
+    <button class="clear-cart" data-clear-cart type="button">Clear cart</button>
+  </div>
+</aside>
+
+
+        
+
+    <script src="js/product.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/home.js"></script>
+
+
+    </body>
+</html>
